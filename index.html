@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Clarity AI</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+    <div class="background">
+
+        <div class="blob blob1"></div>
+
+        <div class="blob blob2"></div>
+
+        <div class="blob blob3"></div>
+
+    </div>
+    <div id="welcomeScreen"
+         class="welcome-screen">
+
+        <div class="welcome-card">
+            <h1>
+                Clarity AI
+            </h1>
+            <p>
+                Your chaotic AI for all your clarifying needs
+            </p>
+            <div class="welcome-features">
+                <span>ELI5</span>
+                <span>Quiz</span>
+                <span>Timetable</span>
+                <span>Summary</span>
+                <span>Translate</span>
+            </div>
+
+            <button id="enterBtn">
+                Enter to attain clarity →
+            </button>
+
+        </div>
+
+    </div>
+    <div class="chat-container">
+        <div class="header">
+
+            <h1>
+                Clarity AI
+            </h1>
+
+            <p>
+                Serving your chaotic needs
+            </p>
+
+        </div>
+
+        <div class="mode-bar">
+
+            <button
+                class="mode active"
+                data-mode="eli5">
+
+                ELI5
+
+            </button>
+
+            <button
+                class="mode"
+                data-mode="quiz">
+
+                Quiz
+
+            </button>
+
+            <button
+                class="mode"
+                data-mode="timetable">
+
+                Timetable
+
+            </button>
+
+            <button
+                class="mode"
+                data-mode="summary">
+
+                Summary
+
+            </button>
+
+            <button
+                class="mode"
+                data-mode="translate">
+
+                Translate
+
+            </button>
+
+        </div>
+        <div id="chatMessages"
+             class="chat-messages">
+
+            <div class="message bot">
+
+                <strong>
+                    Clarity AI
+                </strong>
+
+                <br><br>
+
+                Welcome to your friendly AI
+
+                <br>
+
+                Select a mode and start typing.
+
+            </div>
+
+        </div>
+        <div id="loading"
+             class="hidden loading">
+
+            This will take some time 🙏
+
+        </div>
+        <div class="input-area">
+
+            <label
+                for="fileInput"
+                class="upload-btn">
+
+                🖇️
+
+            </label>
+
+            <input
+                type="file"
+                id="fileInput"
+                accept=".txt"
+                hidden>
+
+            <textarea
+                id="userInput"
+                placeholder="Enter text or upload a .txt file..."></textarea>
+
+            <button id="generateBtn">
+
+                ➤
+
+            </button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
